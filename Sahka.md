@@ -2,3 +2,5 @@
 
 
 Asiakasprofiili: Karo Saharinen
+Karo on 30 vuotias IT-alan lehtori, ja hän töyskentelee JAMK:ssa.
+
