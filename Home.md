@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
+* Rataas-K3214
 * Versionumero X.Y.Z
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely.md)
 
