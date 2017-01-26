@@ -48,7 +48,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Asiakastarina
 
-[Karo](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Sahka)
+[Karo Saharinen](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Sahka)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
