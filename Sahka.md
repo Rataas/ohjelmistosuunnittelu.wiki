@@ -7,4 +7,7 @@
 
 * Karo valmistui itse 8 vuotta sitten JAMKista ja on nyt sielä hyvissä hommissaa. Karo tykkää pelata videopelejä (overwatch, minecraft ja habbo hotel). Hänellä on kaksi lemmikkimarsua, ja hänen mottonsa onkin, " ei narsua ilman marsua"? tämä jääköön jokaisen itse pääteltäväksi.
 ## Ryhmä / segmentti
-* 
+* Asiakas
+
+## Faktaa
+* Karo on leppoisa ja letkeä kaveri. Hänellä on kotonaan uusinta elektroniikkaa, sillä hän onkin hieman hifistelijä laitteiden suhteen.
