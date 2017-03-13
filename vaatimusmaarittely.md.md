@@ -46,6 +46,8 @@ Aapo Ratas
 
 [Täti Kukkahattu(ohjaaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/T%C3%A4ti-Kukkahattu)
 
+[Harri Soikkeli(opiskelija)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Harri-Soikkeli)
+
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti
