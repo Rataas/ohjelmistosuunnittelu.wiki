@@ -74,7 +74,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://puu.sh/uGX41/b6c88c0414.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
