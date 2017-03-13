@@ -29,7 +29,8 @@ Tarkoituksena on suunnitella Jyväskylän ammattikorkeakoululle sovellus joka yk
 Sovelluksen tulisi:
 * Kerätä henkilötietoja opinnäytetyöhön osallistuvilta henkilöiltä ( opiskelija, toimeksiantaja, opinnäytetyön ohjaajat sekä vertaisarvioija).
 * Helpottaa opinnäytetyön seuraamista ohjaajien kannalta. (keskeneräisen työn voi ladata palveluun, mistä ohjaajat voivat sitä tarkastella ja antaa väliarvioita).
-*Laskea opinnäytetyöstä saatu arvosana.
+* Palvelun tulee pystyä jakamaan opinnäytetyö vaiheittain kaikille, jotka ovat sen tekemiseen osallisina, ja vain heille. 
+* Palvelun tulee myöskin helpottaa lopullisen opinnäytetyön arviointia
 
 
 ### Vaatimusmäärittelytyön tilaaja
