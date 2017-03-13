@@ -46,6 +46,8 @@ Aapo Ratas
 
 [Täti Kukkahattu(ohjaaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/T%C3%A4ti-Kukkahattu)
 
+[Olli Opettaja(ohjaaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Olli-Opettaja)
+
 [Harri Soikkeli(opiskelija)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Harri-Soikkeli)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
