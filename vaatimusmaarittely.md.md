@@ -50,6 +50,8 @@ Aapo Ratas
 
 [Harri Soikkeli(opiskelija)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Harri-Soikkeli)
 
+[Johtaja Turhamuro(Opiskelija)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Johtaja-Turhamuro)
+
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti
