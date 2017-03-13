@@ -41,6 +41,7 @@ Karo Saharinen
 Aapo Ratas
 
 ## Asiakastarina
+[Kari Koli(Koulutusvastaava)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Kari-Koli)
 
 [Karo Saharinen(Toimeksiantaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Sahka)
 
