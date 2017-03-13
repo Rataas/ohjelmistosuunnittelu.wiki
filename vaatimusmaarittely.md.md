@@ -56,15 +56,15 @@ Aapo Ratas
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti
+Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
-*Opiskelijat
+* Opiskelijat ( opinnäytetyön tekija, sekä vertaisarvioija)
 
-*Opettajat/arvioijat
+* Opettajat/arvioijat ( ohjaaja 1, joka auttaa työn tekemisessä 18h. Ohjaaja 2, joka opinnäytetyön loppupäässä auttaa vielä 2 tuntia ja kertoo viimeiset parannus ehdotukset.)
 
-*toimeksiantajat
+* toimeksiantaja
 
-*
+* Koulutusvastaava ( Tarkistaa ja hyväksyy opiskelijan ehdotuksen opinnäytetyön aiheesta)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
