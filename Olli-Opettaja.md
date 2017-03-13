@@ -1,4 +1,4 @@
-![]()
+![](http://www.outfittrends.com/wp-content/uploads/2015/08/men-beard-styles.jpg)
 
 #Asiakasprofiili: Olli Opettaja
 
