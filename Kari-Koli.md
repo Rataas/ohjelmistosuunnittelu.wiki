@@ -3,3 +3,12 @@
 #Asiakasprofiili : Kari Koli(Koulutusvastaava)
 
 * Kari on 55-vuotias Jyväskylän ammattikorkeakoulun koulutusvastaava.
+
+* Hänet on juuri ylennetty koulutusvastaavaksi, mistä hänen työtoverinsa iloitsivat, sillä Kari on erittäin pidetty opettajien piirissä.
+
+* Kari pyrkii parhaansa mukaan edesauttamaan opiskelijoiden tarpeita ja heidän edistymistään opinnoissa. 
+
+
+
+#Sidosryhmä:
+* Koulutusvastaava
