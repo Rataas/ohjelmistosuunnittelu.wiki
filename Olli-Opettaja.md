@@ -1,4 +1,4 @@
-![](http://www.outfittrends.com/wp-content/uploads/2015/08/men-beard-styles.jpg)
+![](http://bluffeurope.com/webmedia/images/563x374/BILZERIAN-JULY14-1.jpg)
 
 #Asiakasprofiili: Olli Opettaja
 
