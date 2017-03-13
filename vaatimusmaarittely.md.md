@@ -42,7 +42,7 @@ Aapo Ratas
 
 ## Asiakastarina
 
-[Karo Saharinen](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Sahka)
+[Karo Saharinen(Toimeksiantaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Sahka)
 
 [Täti Kukkahattu(ohjaaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/T%C3%A4ti-Kukkahattu)
 
