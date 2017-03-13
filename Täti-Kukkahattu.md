@@ -4,6 +4,7 @@
 # Asiakasprofiili : Täti Kukkahattu (Ohjaaja)
 
 * Täti on vahvaluonteinen luonnontieteiden opettaja. Hänet tunnetaan värikkäästä tyylistään sekä tavastaan puhua suoraan.
+*Luonteestaan huolimatta hänellä on paljon ystäviä sekä ihailijoita.
 
 ## Ryhmä / segmentti
 *Asiakas
