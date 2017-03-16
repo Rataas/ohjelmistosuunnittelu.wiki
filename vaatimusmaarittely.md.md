@@ -170,7 +170,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 
 
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
+![](https://ninjamock.com/s/TWFMK)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
