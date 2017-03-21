@@ -2,7 +2,7 @@
 # Opinnäytetyön arviointi-palvelun Vaatimusmäärittely
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](http://www.humak.fi/wp-content/uploads/2016/03/450-x-meemi2-260x300.jpg
 
 
 ### Tiedot
