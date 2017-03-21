@@ -102,15 +102,15 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Kirjautuminen opiskelijatunnuksella | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Valmis/Keskeneräinen opinnäytetyö tulee voida ladata sovellukseen tietokoneelta | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa |
+| REQ001 | Kirjautuminen vain JAMK:in tunnuksilla |  
+| REQ002 | Ensimmäisen kirjautumisen yhteydessä luoda uusi ympäristö opinnäytetyölle |
+| REQ003 | Liialliset epäonnistuneet kirjautumisyritykset ilmoitetaan ylläpidolle | 
+| REQ004 | Valmis/Keskeneräinen opinnäytetyö tulee voida ladata sovellukseen tietokoneelta | 
+| REQ005 | Keskeneräisen Opinnäytetyön tulee nähdä opiskelija itse, sekä ohjaajat | 
+| REQ006 | ohjaajien tulee pystyä jättää kommenttinsa versiosta sivustolle | 
+| REQ007 | Sovelluksen tulee ilmoittaa sähköpostilla kun opiskelija tai ohjaaja tekee muutoksia/jättää kommentteja |
+| REQ008 | Valmiiksi merkattun opinnäytetyön tulee nähdä opiskelija sekä kaikki arvioijat | 
+| REQ009 | arvioijat saavat sähköpostivahvistuksen onnistuneesta arvioinnista |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
