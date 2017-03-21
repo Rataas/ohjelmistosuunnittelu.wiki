@@ -100,9 +100,8 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-* Järjestelmän tulee olla käytettävissä vain niille, jotka sitä käyttävät
-* Järjestelmän tulee ilmoittaa tarkastajalle, kun opiskelija lähettää päivitetyn version työstään
-* Järjestelmän tulee myöskin ilmoittaa opinnäytetyöntekijälle kun tarkastaja on tarkastanut sen ja jättänyt kommenttinsa
+
+| id |                       | Vaatimuksen kuvaus |
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
