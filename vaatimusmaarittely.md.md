@@ -100,7 +100,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Kirjautuminen vain JAMK:in tunnuksilla |  
 | REQ002 | Ensimmäisen kirjautumisen yhteydessä luoda uusi ympäristö opinnäytetyölle |
@@ -115,40 +115,36 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|:-:|:-:|
+| NREQ001 | Selainten yhteensopivuus / skaalattavuus | 
+| NREQ002 | Kielivaihtoehdot ( suomi,ruotsi,englanti) |  
+| NREQ003 | Serverit eivät kuormitu useasta samanaikaisesta käyttäjästä |
+| NREQ004 | Jonkinlainen rollback mahdollisuus tai varmuuskopiointi tasa-ajoin |
+| NREQ005 | Sovelluksen korjaukset/päivitykset ajoittuvat hiljaisille käyttöajoille (yöt) |
+
 
 ### Suorituskyky? (Performance)
 
 
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-
-### Luotettavuus?
+| REQ001 | Kestää vähintään 100 käyttäjää kerralla (ylittyessä ei kaadu, vaan enintään hidastelee hieman)| 
+| REQ002 | Uuden ympäristön luominen tulee tapahtua 10 sekunnissa | 
+| REQ003 | Sivustolle lataaminen(työ/kommentit) tulee olla ripeää |  
 
 
+### Tietoturvavaatimukset
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+
+
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | Yhteyden tulee olla salattu | 
+| REQ002 | Vain asianomaisilla on oikeus nähdä työ | 
+| REQ003 | Varmuuskopiointi päivittäin toiselle serverille | 
+| REQ004 | Istunto keskeytyy kun käyttäjä ei ole tehnyt mitään 30 minuuttiin | 
+| REQ005 | Kirjautumisen yhteydessä ensimmäisellä kerralla valittu Turvakysymys, johon vain henkilö itse osaa vastata| 
 
 ### Käytettävyys
 
