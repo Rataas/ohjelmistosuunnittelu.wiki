@@ -19,8 +19,7 @@
 
 ## Johdatus
 
-tekstiä
-
+Kyseessä on vaatimusmäärittely Jyväskylän Ammattikorkeakoululle tehtävästä sovelluksesta minkä on tarkoitus helpottaa, sekä nopeuttaa opinnäytetyön valmistelua ja arviointia opinnäytetyön tekijän sekä arvioijien välillä. Vaatimusmäärittelyn tulee tuoda esille etenkin eri sidosryhmät, käyttötapaukset ja muut toiminnalliset vaatimukset.
 
 ### Palvelukuvaus
 
