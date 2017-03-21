@@ -115,7 +115,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |  |  |
 |:-:|:-:|:-:|:-:|
 | NREQ001 | Selainten yhteensopivuus / skaalattavuus | 
 | NREQ002 | Kielivaihtoehdot ( suomi,ruotsi,englanti) |  
@@ -127,7 +127,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 ### Suorituskyky? (Performance)
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |  |  |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Kestää vähintään 100 käyttäjää kerralla (ylittyessä ei kaadu, vaan enintään hidastelee hieman)| 
 | REQ002 | Uuden ympäristön luominen tulee tapahtua 10 sekunnissa | 
@@ -138,7 +138,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |  |  |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Yhteyden tulee olla salattu | 
 | REQ002 | Vain asianomaisilla on oikeus nähdä työ | 
