@@ -3,10 +3,9 @@
 Ensimmäisen kirjautumisen yhteydessä luotava ympäristö opinnäytetyötä varten.
 
 
-###Laatija
+###Laatija 
 
   * Päiväys / Versio	23.3.2017 / 0.1
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Opinnäyetyön ympäristön luominen
 	
 ### Käyttäjäroolit 
@@ -27,15 +26,14 @@ Ensimmäisen kirjautumisen yhteydessä luotava ympäristö opinnäytetyötä var
   * 1	Opiskelija kirjautuu palveluun omilla JAMK:n tunnuksillaan. Sovellus saa opiskelijatunnuksen avulla itsellensä tarvittavat tiedot opiskelijasta JAMK:n tietokannasta. Opiskelija tarkistaa ja vahvistaa tiedot oikeiksi.
   * 2	Ohjaajat kirjautuvat palveluun omilla tunnuksillaan, ja etsivät Opiskelijan joko nimellä tai opiskelijatunnuksella ja "linkittävät" itsensä kyseisen opinnäytetyön ohjaajaksi.
   * 3	Sovellus luo opinnäytetyölle ympäristön ja jakaa arviointiin osallisille käyttöoikeudet / tarvittavat tiedot osoitetietoja.
-  * 4  Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
+  * 4  Järjestelmä tallentaa hyväksytyt tiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
 
 ### Poikkeukset
  
-   * P1	
+   * P1	Jos JAMK:in tunnuksilla kirjautuminen ei onnistu, yhteys ylläpitöön jolloin luodaan ympäristö manuaalisesti
+   * P2 Ohjaaja ei löydä opiskelijaa nimellä/opiskelijatunnuksella. Yhteys ylläpitoon jolloin ympäristö luodaan manuaalisesti
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+
 
 Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
