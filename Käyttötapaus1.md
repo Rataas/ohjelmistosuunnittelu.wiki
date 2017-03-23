@@ -31,27 +31,17 @@ Ensimmäisen kirjautumisen yhteydessä luotava ympäristö opinnäytetyötä var
 ### Poikkeukset
  
    * P1	Jos JAMK:in tunnuksilla kirjautuminen ei onnistu, yhteys ylläpitöön jolloin luodaan ympäristö manuaalisesti
-   * P2 Ohjaaja ei löydä opiskelijaa nimellä/opiskelijatunnuksella. Yhteys ylläpitoon jolloin ympäristö luodaan manuaalisesti
+   * P2 Ohjaaja ei löydä opiskelijaa nimellä/opiskelijatunnuksella. Yhteys ylläpitoon jolloin ohjaaja linkitetään työhön manuaalisesti
 
-
-
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
-	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Opinnäytetyölle on luotu uusi ympäristö. Lisäksi käyttäjien tiedot sekä käyttöoikeudet on tallennettu.
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.100/päivässä
+Uusia ympäristöjä tehdään aina kun uusi opinnäytetyö aloitetaan. n 50-100 kuukaudessa.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+
 
 
 
