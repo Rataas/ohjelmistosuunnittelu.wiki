@@ -3,7 +3,7 @@
 Ensimmäisen kirjautumisen yhteydessä luotava ympäristö opinnäytetyötä varten.
 
 
-###Laatija 
+### Laatija 
 
   * Päiväys / Versio	23.3.2017 / 0.1
   * Opinnäyetyön ympäristön luominen
