@@ -95,7 +95,8 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 
 
-![]()
+![UseCase1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)
+![UseCase2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus2)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
