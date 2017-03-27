@@ -157,10 +157,10 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 | Id | Vaatimuksen kuvaus |  | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-1) | Kirjautuminen JAMK:in tunnuksilla |  | Aapo | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| [Testitapaus 2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-2) | Opinnäytetyön lataaminen/jakaminen sivustolle | Testattavuus | Aapo | 
+| [Testitapaus 3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-3) | Vaatimus? | Testattavuus | Kuka vastaa | 
+| [Testitapaus 4](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-4) | Vaatimus? | Testattavuus | Kuka vastaa | 
+| [Testitapaus 5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5) | Vaatimus? | Testattavuus | Kuka vastaa | 
 
 
 
