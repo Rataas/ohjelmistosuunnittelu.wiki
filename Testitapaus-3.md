@@ -1,26 +1,27 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 003
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Aapo
+  * Testitapauksen hyväksyjä: Aapo
+  * Luontipvm : 26.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 26.03.2017 - Aapo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
-
-### Lähde testille
+Suorituskykytestaus. Testataan sivuston suorituskykyä lisäämällä liikennettä odotettu käyttäjämäärä ja tästä vielä enemmän.
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+* Testi on suunniteltu yleisen suorituskyvyn testaamiseksi.
+
+* REQ001	Kestää vähintään 100 käyttäjää kerralla (ylittyessä ei kaadu, vaan enintään hidastelee hieman)
+
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* tulee olla vähintään 100 opinnäytetyö ympäristöä, sekä kaikille näille 6 käyttäjää.
 
 ### Testiaskeleet (Test Steps)
 
@@ -29,8 +30,8 @@ Askel ja odotettu tulos
 
 | Askel | Toiminta | Odotettu lopputulos |  |
 |:-:|:-:|:-:|:-:|
-| 1 |  |  |
-| 2 |  |  | 
+| 1 | Kirjaudutaan 10 alustalle 6 käyttäjällä | sivusto toimii normaalisti ilman hidastelua |
+| 2 | kuormitetaan sivustoa 600 käyttäjällä samanaikaisesti  | Sivusto toimii normaalisti | 
 | 3 |  |  |
 | 4 |  |  |
 | 5 |  |  |
