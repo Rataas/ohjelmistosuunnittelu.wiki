@@ -41,7 +41,7 @@ Palvelun tulee saada tiedot JAMK:in tunnuksista ja rajoittaa kirjautuminen niill
 ### Testin lopputilanne (End-State)
 
 
-### Testin "tuomio"/tulos (Pass/Fail Criteria):
+### Testin tulos (Pass/Fail Criteria):
 
 * PASS: Kirjautuminen onnistuu vain JAMK:in tunnuksilla
 * FAIL: Kirjautuminen ei onnistu JAMK:in tunnuksilla, tai kirjautuminen onnistuu myös muilla kuin JAMK:in tunnuksilla.
