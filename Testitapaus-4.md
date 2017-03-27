@@ -27,14 +27,14 @@ Minkä pohjalta testi on suunniteltu?
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Toiminta | Odotettu lopputulos |  |
+|:-:|:-:|:-:|:-:|
+| 1 |  |  |
+| 2 |  |  | 
+| 3 |  |  |
+| 4 |  |  |
+| 5 |  |  |
+| 6 |  |  |
  
 ### Huomioitava testin aikana
 
