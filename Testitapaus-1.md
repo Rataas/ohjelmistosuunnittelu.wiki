@@ -1,40 +1,38 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 001
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Aapo Ratas
+  * Testitapauksen hyväksyjä: Aapo Ratas
+  * Luontipvm : 26.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 26.03.2017 - Aapo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Pyritään kirjautumaan onnistuneesti Opinnäytetyön sivustolle JAMK:in tunnuksilla.
 
 ### Lähde testille
 
 Minkä pohjalta testi on suunniteltu?
 
-* vaatimus,ominaisuus,
+Testi on suunniteltu Käyttötapauksen 1 ja sen vaatimusten pohjalta:
 
-### Alkutilanne (Pre-state): 
+[Käyttötapaus1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+### Alkutilanne : 
+
+* Käyttäjällä tulee olla voimassa olevat JAMK:in tunnukset.
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+| Askel | Toiminta | Odotettu lopputulos |  |
+|:-:|:-:|:-:|:-:|
+| 1 | Kirjaudutaan sivustolle JAMK:in tunnuksilla | Kirjautuminen onnistunut |
+| 2 | Kirjaudutaan sivustolle väärillä tunnuksilla | Kirjautuminen epäonnistunut |   
  
 ### Huomioitava testin aikana
 
