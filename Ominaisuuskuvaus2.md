@@ -34,10 +34,6 @@ Näiden käyttötapausten tulee olla suoritettuna, ennen kuin opiskelija voi lis
 
 * NREQ004 	Jonkinlainen rollback mahdollisuus tai varmuuskopiointi tasa-ajoin
 
-### Ominaisuuteen liittyvät rajaukset
-
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
@@ -50,9 +46,3 @@ Näiden käyttötapausten tulee olla suoritettuna, ennen kuin opiskelija voi lis
 | [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 | [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty/ Hylätty | - |
