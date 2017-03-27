@@ -48,4 +48,4 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Status | |
 |:----:|:----:|
-| Hyväksytty/ Hylätty | - |
+| Tehty / Tekemättä | - |
