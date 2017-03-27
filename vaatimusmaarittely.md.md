@@ -154,9 +154,9 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 ### Testitapaukset
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus |  | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-1) | Kirjautuminen JAMK:in tunnuksilla |  | Aapo | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
