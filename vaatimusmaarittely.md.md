@@ -145,11 +145,11 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 
 
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Ominaisuus | Prioriteetti | 
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus1) | | |
-| [Ominaisuus 2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Ominaisuuskuvaus2) | | |
-| [Ominaisuus 3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus3) | | |
+| [Ominaisuus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus1) | Korkea | 
+| [Ominaisuus 2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Ominaisuuskuvaus2) | Korkea | 
+| [Ominaisuus 3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus3) | Korkea | 
 
 
 
