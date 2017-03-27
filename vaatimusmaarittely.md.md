@@ -152,7 +152,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 | [Ominaisuus 3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus3) | Korkea | |
 
 
-# Testitapaukset
+### Testitapaukset
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
