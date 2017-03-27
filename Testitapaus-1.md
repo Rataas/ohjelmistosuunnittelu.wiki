@@ -36,12 +36,12 @@ Askel ja odotettu tulos
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+Palvelun tulee saada tiedot JAMK:in tunnuksista ja rajoittaa kirjautuminen niille käyttäjille. Kirjainkoot tulee ottaa huomioon.
 
 ### Testin lopputilanne (End-State)
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Kirjautuminen onnistuu vain JAMK:in tunnuksilla
+* FAIL: Kirjautuminen ei onnistu JAMK:in tunnuksilla, tai kirjautuminen onnistuu myös muilla kuin JAMK:in tunnuksilla.
