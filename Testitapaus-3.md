@@ -30,21 +30,18 @@ Askel ja odotettu tulos
 
 | Askel | Toiminta | Odotettu lopputulos |  |
 |:-:|:-:|:-:|:-:|
-| 1 | Kirjaudutaan 10 alustalle 6 käyttäjällä | sivusto toimii normaalisti ilman hidastelua |
+| 1 | Kirjaudutaan 100 alustalle 6 käyttäjällä | sivusto toimii normaalisti ilman hidastelua |
 | 2 | kuormitetaan sivustoa 600 käyttäjällä samanaikaisesti  | Sivusto toimii normaalisti | 
-| 3 |  |  |
-| 4 |  |  |
-| 5 |  |  |
-| 6 |  |  |
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Palvelua tulee kuormittaa eri osotteista ja osittain myös samanaikaisesti eri tapoja käyttäen.
 
 ### Testin lopputilanne (End-State)
 
+Sivustoa on kuormitettu esimerkiksi pingaamalla kaikkien käyttäjien edestä, ja se ei ole kaatunut tai muuten hidastellut huomattavasti
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Sivusto toimii normaalisti kaatumatta/hidastelematta kun sitä kuormitetaan oletetun käyttäjämäärän edestä.
+* FAIL: Sivusto kaatuu tai se hidastelee huomattavasti 
