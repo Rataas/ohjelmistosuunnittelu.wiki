@@ -41,6 +41,10 @@ Karo Saharinen
 Aapo Ratas
 
 ## Asiakastarina
+
+
+## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+
 [Kari Koli(Koulutusvastaava)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Kari-Koli)
 
 [Karo Saharinen(Toimeksiantaja)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Sahka)
@@ -53,17 +57,6 @@ Aapo Ratas
 
 [Johtaja Turhamuro(Opiskelija)](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Johtaja-Turhamuro)
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
-
-* Opiskelijat ( opinnäytetyön tekija, sekä vertaisarvioija)
-
-* Opettajat/arvioijat ( ohjaaja 1, joka auttaa työn tekemisessä 18h. Ohjaaja 2, joka opinnäytetyön loppupäässä auttaa vielä 2 tuntia ja kertoo viimeiset parannus ehdotukset.)
-
-* toimeksiantaja
-
-* Koulutusvastaava ( Tarkistaa ja hyväksyy opiskelijan ehdotuksen opinnäytetyön aiheesta)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
