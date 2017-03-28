@@ -78,6 +78,11 @@ Aapo Ratas
 [Opinnäytetyön arviointi](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus2)
 
 
+## Viestiyhteyskaavio
+
+![Viestiyhteyskaavio](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Viestiyhteyskaavio)
+
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | Id | Vaatimuksen kuvaus |  |  |
