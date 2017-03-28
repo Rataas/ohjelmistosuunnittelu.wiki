@@ -31,7 +31,7 @@ Askel ja odotettu tulos
 
 | Askel | Toiminta | Odotettu lopputulos |  |
 |:-:|:-:|:-:|:-:|
-| 1 | Kirjaudutaan sivustolle JAMK:in tunnuksilla | Kirjautuminen onnistunut |
+| 1 | Kirjaudutaan sivustolle JAMK:in tunnuksilla | Kirjautuminen onnistunut / ympäristö luotu|
 | 2 | Kirjaudutaan sivustolle väärillä tunnuksilla | Kirjautuminen epäonnistunut |   
  
 ### Huomioitava testin aikana
