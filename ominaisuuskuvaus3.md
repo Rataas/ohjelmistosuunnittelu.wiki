@@ -51,10 +51,3 @@ Arvion jättävät seuraavat henkilöt:
 | [Testitapaus5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5)  |  | Aapo |
 
 
-
-
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Hyväksytty / Hylätty | - |
