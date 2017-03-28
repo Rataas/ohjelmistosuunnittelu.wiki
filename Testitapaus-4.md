@@ -10,17 +10,20 @@
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Opiskelija on jättänyt version opinnäytetyöstään. Ohjaaja haluaa jättää kommenttia sivustolle.
 
 ### Lähde testille
+Testi suoritetaan osittain seuraavien ominaisuuksien ja vaatimusten mukaan:
 
-Minkä pohjalta testi on suunniteltu?
+[Ominaisuuskuvaus2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Ominaisuuskuvaus2)
 
-* vaatimus,ominaisuus,
+* REQ005 Keskeneräisen Opinnäytetyön tulee nähdä opiskelija itse, sekä ohjaajat
+* REQ006 ohjaajien tulee pystyä jättää kommenttinsa versiosta sivustolle
+* REQ007 Sovelluksen tulee ilmoittaa sähköpostilla kun opiskelija tai ohjaaja tekee muutoksia/jättää kommentteja
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Opiskelija on jättänyt työnsä sivustolle. Ohjaaja on saanut tästä ilmoituksen ja jättää kommentin työstä.
 
 ### Testiaskeleet (Test Steps)
 
@@ -29,21 +32,20 @@ Askel ja odotettu tulos
 
 | Askel | Toiminta | Odotettu lopputulos |  |
 |:-:|:-:|:-:|:-:|
-| 1 |  |  |
-| 2 |  |  | 
-| 3 |  |  |
-| 4 |  |  |
-| 5 |  |  |
-| 6 |  |  |
+| 1 | Opiskelija jättää tiedoston sivustolle | Ohjaaja saa ilmoituksen |
+| 2 | Ohjaaja kirjoittaa mielipiteensä kommenttina | Kommentin jättäminen onnistuu | 
+| 3 | Kommentti jätettiin onnistuneesti | Opiskelija sai viestin kommentista |
+
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Tulee käyttää, sekä opiskelijan että ohjaajan tunnuksia, jotta voidaan varmistua jokaisen vaiheen toimivuudesta. Myös reaaliaikaisuus on tärkeää testin jokaisessa vaiheessa.
 
 ### Testin lopputilanne (End-State)
 
+Ohjaaja on jättänyt kommenttinsa onnistuneeti, ja opiskelija on saanut tästä ilmoituksen.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Kommentti jätetty onnistuneesti. Edellämainitut askeleet toteutuneet.
+* FAIL: Jokin edellämainituista askeleista tai vaatimuksista ei toteudu.
