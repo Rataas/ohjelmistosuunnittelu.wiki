@@ -40,5 +40,5 @@ Näiden käyttötapausten tulee olla suoritettuna, ennen kuin opiskelija voi lis
 
 | Testi  |  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-2)  | |  |
+| [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-2)  | | Aapo |
 
