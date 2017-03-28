@@ -12,6 +12,7 @@ Opiskelija lisää sivustolle keskeneräisen opinnäytetyön myös ohjaajan näh
 Näiden käyttötapausten tulee olla suoritettuna, ennen kuin opiskelija voi lisätä työn sivustolle:
 
 * [Käyttötapaus1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)
+* [Testitapaus2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-2)
 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
