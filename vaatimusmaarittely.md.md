@@ -73,6 +73,8 @@ Aapo Ratas
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+![](https://puu.sh/v1nGQ/beac084a0e.png)
+
 [Ympäristön luominen](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)
 
 [Opinnäytetyön arviointi](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus2)
