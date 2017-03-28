@@ -80,7 +80,7 @@ Aapo Ratas
 
 ## Viestiyhteyskaavio
 
-![Viestiyhteyskaavio](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Viestiyhteyskaavio)
+![Viestiyhteyskaavio](https://puu.sh/v1n8D/a025a30d53.png)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
