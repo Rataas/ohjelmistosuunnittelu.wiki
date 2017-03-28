@@ -43,5 +43,5 @@ Palvelun tulee saada tiedot JAMK:in tunnuksista ja rajoittaa kirjautuminen niill
 
 ### Testin tulos (Pass/Fail Criteria):
 
-* PASS: Kirjautuminen onnistuu vain JAMK:in tunnuksilla
+* PASS: Kirjautuminen onnistuu vain JAMK:in tunnuksilla, lisäksi ympäristö luotu onnistuneesti
 * FAIL: Kirjautuminen ei onnistu JAMK:in tunnuksilla, tai kirjautuminen onnistuu myös muilla kuin JAMK:in tunnuksilla.
