@@ -1,12 +1,12 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 004
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Aapo
+  * Testitapauksen hyväksyjä: Aapo
+  * Luontipvm : 26.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 26.03.2017 - Aapo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
