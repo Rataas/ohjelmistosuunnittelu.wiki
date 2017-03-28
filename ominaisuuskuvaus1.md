@@ -45,8 +45,3 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)  |  | Aapo |
 
 
-###  Aikataulu
-
-| Status | |
-|:----:|:----:|
-| Tehty / Tekemättä | - |
