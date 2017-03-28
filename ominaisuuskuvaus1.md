@@ -40,9 +40,9 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
+| Testi  |   | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)  | Use Case 1  | Aapo |
+| [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)  |  | Aapo |
 
 
 ###  Aikataulu
