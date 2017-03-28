@@ -97,6 +97,7 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 | REQ007 | Sovelluksen tulee ilmoittaa sähköpostilla kun opiskelija tai ohjaaja tekee muutoksia/jättää kommentteja |
 | REQ008 | Valmiiksi merkattun opinnäytetyön tulee nähdä opiskelija sekä kaikki arvioijat | 
 | REQ009 | arvioijat saavat sähköpostivahvistuksen onnistuneesta arvioinnista |
+| REQ010 | Palvelun tulee pystyä laskemaan kaikkien arviointien keskiarvo |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
