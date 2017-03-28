@@ -12,6 +12,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * [Käyttötapaus2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus2)
 
+* [Testitapaus5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5)
+
 
 
 ### Mahdolliset käyttäjätarinat
@@ -44,11 +46,10 @@ Arvion jättävät seuraavat henkilöt:
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi  | Testin lähde  | Kuka vastaa  |
+| Testi | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
-| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
-| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-
+| [Testitapaus5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5)  | Aapo |
+
 
 
 ###  Aikataulu
