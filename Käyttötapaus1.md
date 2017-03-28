@@ -17,6 +17,8 @@ Ensimmäisen kirjautumisen yhteydessä luotava ympäristö opinnäytetyötä var
 
 ### Esitiedot/ehdot	
 
+  * Käyttötapaus perustuu [Ominaisuuskuvaus1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus1) :sen määrityksiin ja vaatimuksiin. 
+
   * Ohjaajat ja Opiskelija kirjautuvat järjestelmään JAMK:in tunnuksilla ja hyväksyvät roolinsa kyseisessä työssä.
   * Sovellus luo uuden ympäristön / käyttäjät ja käyttöoikeudet sitä mukaa kun kukin kirjautuu ensimmäisen kerran.
   * Sovellus ilmoittaa ohjaajille kaikkien työhön/arviointiin osallistuvien tiedot.
