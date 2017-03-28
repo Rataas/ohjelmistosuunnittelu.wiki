@@ -158,9 +158,9 @@ Opinnäytetyöhön tehtyä sovellusta käyttävät pääsääntöisesti:
 |:-:|:-:|:-:|:-:|
 | [Testitapaus 1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-1) | Kirjautuminen JAMK:in tunnuksilla |  | Aapo | 
 | [Testitapaus 2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-2) | Opinnäytetyön lataaminen/jakaminen sivustolle | Testattavuus | Aapo | 
-| [Testitapaus 3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-3) | Vaatimus? | Testattavuus | Kuka vastaa | 
-| [Testitapaus 4](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-4) | Vaatimus? | Testattavuus | Kuka vastaa | 
-| [Testitapaus 5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5) | Vaatimus? | Testattavuus | Kuka vastaa | 
+| [Testitapaus 3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-3) | Suorituskyvyn testaaminen | Testattavuus | Aapo | 
+| [Testitapaus 4](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-4) | Kommentin jättäminen | Testattavuus | Aapo | 
+| [Testitapaus 5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5) | Arviointien jättäminen/keskiarvon laskeminen | Testattavuus | Aapo | 
 
 
 
