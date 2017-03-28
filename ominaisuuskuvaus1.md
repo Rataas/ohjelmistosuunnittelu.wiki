@@ -12,6 +12,7 @@ Opiskelijan alkaessa tehdä opinnäytetyötä, hän kirjautuu opinnäytetyötä 
 Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Käyttötapaus1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus1)
+* [Testitapaus1](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
