@@ -17,7 +17,7 @@ Käyttäjät arvioivat valmiin opinnäytetyön
 
 ### Esitiedot/ehdot	
 
-  * Käyttötapaus perustuu [Ominaisuuskuvaus2](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus3):den ominaisuuksiin ja vaatimuksiin.
+  * Käyttötapaus perustuu [Ominaisuuskuvaus3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus3) :sen ominaisuuksiin ja vaatimuksiin.
 
   * Opiskelija on saanut työnsä valmiiksi, ja on jättänyt lopullisen version työstään sovellukseen. Sovellus on lähettänyt kaikille arvioijille ilmoituksen sähköpostiin, että työ tulee arvioida.
 
