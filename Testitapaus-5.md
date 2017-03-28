@@ -1,49 +1,53 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 005
 
-  * Testitapauksen suunnittelija: xxxx
-  * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Testitapauksen suunnittelija: Aapo
+  * Testitapauksen hyväksyjä: Aapo
+  * Luontipvm : 26.03.2017
 
 ### Päivityshistoria
 
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+* versio 0.1 - 26.03.2017 - Aapo - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Testataan Sovelluksen toimivuutta keskiarvon laskemiseen sekä kaikkien arvioiden jättämiseen jokaisen käyttäjän osalta.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+Testi on suunniteltu seuraavien ominaisuuden ja sen vaatimusten pohjalta:
 
-* vaatimus,ominaisuus,
+* [Ominaisuuskuvaus3](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/ominaisuuskuvaus3)
+
+* REQ008 Valmiiksi merkattun opinnäytetyön tulee nähdä opiskelija sekä kaikki arvioijat
+* REQ009 arvioijat saavat sähköpostivahvistuksen onnistuneesta arvioinnista
+
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Opiskelija on jättänyt opinnäytetyönsä ja merkannut sen valmiiksi. Kaikki käyttäjät ovat saaneet tästä ilmoituksen ja ovat valmiita arvioimaan työn.
 
 ### Testiaskeleet (Test Steps)
 
+Tämä toimenpide suoritetaan kaikille käyttäjille jotka ovat oikeutettuja arviointiin( Opiskelija, Ohjaaja1, Ohjaaja2, Työnantaja, vertaisarvioija)
 
 Askel ja odotettu tulos
 
 | Askel | Toiminta | Odotettu lopputulos |  |
 |:-:|:-:|:-:|:-:|
-| 1 |  |  |
-| 2 |  |  | 
-| 3 |  |  |
-| 4 |  |  |
-| 5 |  |  |
-| 6 |  |  |
+| 1 | Kirjaudutaan käyttäjänä sisään | Nähdään arviointia vaille oleva työ |
+| 2 | Arvioidaan työ | Ohjelma pyytää tarkastamaan arvioinnin | 
+| 3 | Lähetetään arviointi | Sovellus hyväksyy arvioinnin ja ilmoittaa sen onnistuneen |
+| 4 | Ohjelma laskee arviointien keskiarvon | ohjelma ilmoittaa kaikille työn keskiarvon |
+
  
 ### Huomioitava testin aikana
 
-* Huomio 1
-
+* Kaikkien arvioijien tulee jättää oma arviointinsa. Sovelluksen tulee pystyä laskemaan Keskiarvo, sekä painottaa Ohjaajien arviointia sille määritetyllä tavalla.
 ### Testin lopputilanne (End-State)
 
+Kaikki ovat jättäneet arvionsa, ja keskiarvo on laskettu onnistuneesti. Opiskelija on saanut ilmoituksen Työnsä arviosta.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Arviot on jätetty, ja keskiarvo on laskettu onnistuneesti. Lisäksi opiskelija näkee keskiarvon
+* FAIL: Joku käyttäjä ei voinut jättää arviota/sovellus ei laskenut keskiarvoa onnistuneesti.
