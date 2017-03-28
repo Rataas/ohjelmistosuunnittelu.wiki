@@ -42,6 +42,7 @@ Aapo Ratas
 
 ## Asiakastarina
 
+[Asiakastarina](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Asiakantarina)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
