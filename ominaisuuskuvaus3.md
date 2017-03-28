@@ -46,7 +46,7 @@ Arvion jättävät seuraavat henkilöt:
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
-| Testi | Kuka vastaa  |
+| Testi | Kuka vastaa |
 |:-: | :-:|:-:|
 | [Testitapaus5](https://github.com/Rataas/ohjelmistosuunnittelu/wiki/Testitapaus-5)  | Aapo |
 
