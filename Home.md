@@ -8,7 +8,7 @@
 ### Tiedot
 
 * Rataas-K3214
-* Versionumero X.Y.Z
+* Versionumero 1.0
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely.md)
 
 
